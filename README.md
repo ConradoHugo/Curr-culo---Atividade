@@ -1,1 +1,1 @@
-# Curr-culo---Atividade
+# Curriculo---Atividade
